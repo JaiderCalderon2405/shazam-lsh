@@ -19,7 +19,7 @@ python tools/preparar_canciones.py mis_canciones
 python -m pytest -q                       # 6 pruebas unitarias
 python demo.py                            # clip aleatorio con efecto de celular + ruido
 python demo.py --clip mi_grabacion.wav    # su propia grabación
-python -m experiments.run_experiments     # ~25 min; genera results/ y figures/
+python -m experiments.run_experiments     # ~1 h (un solo núcleo); genera results/ y figures/
 ```
 
 ## Datos
