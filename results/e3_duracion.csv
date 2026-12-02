@@ -1,0 +1,13 @@
+dur,cond,acc
+2.0,ruido_10,0.92
+2.0,ruido_0,0.54
+2.0,celular,0.6
+3.0,ruido_10,0.92
+3.0,ruido_0,0.68
+3.0,celular,0.73
+5.0,ruido_10,0.99
+5.0,ruido_0,0.81
+5.0,celular,0.88
+10.0,ruido_10,1.0
+10.0,ruido_0,0.85
+10.0,celular,0.92

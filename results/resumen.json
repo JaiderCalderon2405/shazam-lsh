@@ -1,0 +1,214 @@
+{
+  "base": {
+    "canciones": 292,
+    "reales": 5,
+    "ventanas": 12588,
+    "minutos_audio": 234.5,
+    "build_s": 30.5,
+    "memoria_bytes": {
+      "firmas": 25780224,
+      "tablas_lsh": 21412624,
+      "conjuntos_crudos": 54787416
+    },
+    "hashes_por_ventana": 544.0440896091516
+  },
+  "e1_exactitud": {
+    "LSH b=128,r=2": {
+      "limpio": 1.0,
+      "ruido_20": 1.0,
+      "ruido_10": 0.975,
+      "ruido_5": 0.905,
+      "ruido_0": 0.765,
+      "celular": 0.87,
+      "conversacion": 0.88
+    },
+    "LSH b=64,r=2": {
+      "limpio": 0.995,
+      "ruido_20": 1.0,
+      "ruido_10": 0.945,
+      "ruido_5": 0.845,
+      "ruido_0": 0.67,
+      "celular": 0.765,
+      "conversacion": 0.85
+    },
+    "LSH b=64,r=4": {
+      "limpio": 0.855,
+      "ruido_20": 0.765,
+      "ruido_10": 0.39,
+      "ruido_5": 0.185,
+      "ruido_0": 0.045,
+      "celular": 0.03,
+      "conversacion": 0.35
+    },
+    "LSH b=85,r=3": {
+      "limpio": 0.975,
+      "ruido_20": 0.94,
+      "ruido_10": 0.79,
+      "ruido_5": 0.545,
+      "ruido_0": 0.285,
+      "celular": 0.325,
+      "conversacion": 0.685
+    },
+    "fuerza_bruta": {
+      "limpio": 1.0,
+      "ruido_20": 1.0,
+      "ruido_10": 0.99,
+      "ruido_5": 0.965,
+      "ruido_0": 0.925,
+      "celular": 0.955,
+      "conversacion": 0.87
+    }
+  },
+  "e1_exactitud_reales": {
+    "LSH b=128,r=2": {
+      "limpio": 1.0,
+      "ruido_20": 1.0,
+      "ruido_10": 1.0,
+      "ruido_5": 1.0,
+      "ruido_0": 1.0,
+      "celular": 1.0,
+      "conversacion": 1.0
+    },
+    "LSH b=64,r=2": {
+      "limpio": 1.0,
+      "ruido_20": 1.0,
+      "ruido_10": 1.0,
+      "ruido_5": 1.0,
+      "ruido_0": 0.96,
+      "celular": 0.96,
+      "conversacion": 1.0
+    },
+    "LSH b=64,r=4": {
+      "limpio": 0.96,
+      "ruido_20": 0.88,
+      "ruido_10": 0.84,
+      "ruido_5": 0.56,
+      "ruido_0": 0.16,
+      "celular": 0.04,
+      "conversacion": 0.56
+    },
+    "LSH b=85,r=3": {
+      "limpio": 1.0,
+      "ruido_20": 0.92,
+      "ruido_10": 1.0,
+      "ruido_5": 0.92,
+      "ruido_0": 0.76,
+      "celular": 0.52,
+      "conversacion": 0.92
+    },
+    "fuerza_bruta": {
+      "limpio": 1.0,
+      "ruido_20": 1.0,
+      "ruido_10": 1.0,
+      "ruido_5": 1.0,
+      "ruido_0": 1.0,
+      "celular": 1.0,
+      "conversacion": 1.0
+    }
+  },
+  "e1_costos": {
+    "ms": {
+      "LSH b=128,r=2": 79.6602,
+      "LSH b=64,r=2": 45.0384,
+      "LSH b=64,r=4": 0.9394,
+      "LSH b=85,r=3": 3.3307,
+      "fuerza_bruta": 1136.7033
+    },
+    "cand": {
+      "LSH b=128,r=2": 867.8957,
+      "LSH b=64,r=2": 486.5607,
+      "LSH b=64,r=4": 2.1943,
+      "LSH b=85,r=3": 27.35,
+      "fuerza_bruta": 12588.0
+    },
+    "off_err": {
+      "LSH b=128,r=2": 0.3114,
+      "LSH b=64,r=2": 0.3207,
+      "LSH b=64,r=4": 0.3243,
+      "LSH b=85,r=3": 0.337,
+      "fuerza_bruta": 0.2981
+    },
+    "frac_cand": {
+      "LSH b=128,r=2": 0.0689,
+      "LSH b=64,r=2": 0.0387,
+      "LSH b=64,r=4": 0.0002,
+      "LSH b=85,r=3": 0.0022,
+      "fuerza_bruta": 1.0
+    }
+  },
+  "e2_max_abs_dif": 0.03796485214799783,
+  "e2_mean_abs_dif": 0.005321605257489498,
+  "e3": {
+    "celular": {
+      "2.0": 0.6,
+      "3.0": 0.73,
+      "5.0": 0.88,
+      "10.0": 0.92
+    },
+    "ruido_0": {
+      "2.0": 0.54,
+      "3.0": 0.68,
+      "5.0": 0.81,
+      "10.0": 0.85
+    },
+    "ruido_10": {
+      "2.0": 0.92,
+      "3.0": 0.92,
+      "5.0": 0.99,
+      "10.0": 1.0
+    }
+  },
+  "e4": {
+    "tau": 0.115,
+    "tpr": 0.7,
+    "fpr": 0.05,
+    "score_out_max": 0.13533834586466165,
+    "score_in_mediana": 0.1471681471681472
+  },
+  "e5": [
+    {
+      "canciones": 50,
+      "ventanas": 2916,
+      "ms_lsh": 23.287,
+      "ms_brute": 261.05,
+      "cand": 244.062,
+      "mem_firmas_MB": 5.972,
+      "mem_lsh_MB": 5.518,
+      "mem_crudo_MB": 13.384,
+      "speedup": 11.21
+    },
+    {
+      "canciones": 100,
+      "ventanas": 4916,
+      "ms_lsh": 37.355,
+      "ms_brute": 439.067,
+      "cand": 398.975,
+      "mem_firmas_MB": 10.068,
+      "mem_lsh_MB": 9.036,
+      "mem_crudo_MB": 22.091,
+      "speedup": 11.754
+    },
+    {
+      "canciones": 200,
+      "ventanas": 8913,
+      "ms_lsh": 62.167,
+      "ms_brute": 783.954,
+      "cand": 683.462,
+      "mem_firmas_MB": 18.254,
+      "mem_lsh_MB": 15.655,
+      "mem_crudo_MB": 39.093,
+      "speedup": 12.61
+    },
+    {
+      "canciones": 292,
+      "ventanas": 12588,
+      "ms_lsh": 86.933,
+      "ms_brute": 1112.562,
+      "cand": 951.6,
+      "mem_firmas_MB": 25.78,
+      "mem_lsh_MB": 21.413,
+      "mem_crudo_MB": 54.787,
+      "speedup": 12.798
+    }
+  ]
+}

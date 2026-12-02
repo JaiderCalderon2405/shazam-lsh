@@ -1,0 +1,7 @@
+results/*.pkl
+__pycache__/
+.venv/
+results/e2_pares_curva_s.csv
+# canciones con derechos de autor: no subirlas a un repositorio público
+data/real/*.wav
+mis_canciones/
